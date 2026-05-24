@@ -1,0 +1,16 @@
+# Python виртуальное окружение и кэш
+venv/
+.venv/
+__pycache__/
+*.pyc
+users.db
+bandit_report.html
+bandit_report.json
+
+# Node.js зависимости и отчеты
+node_modules/
+npm-debug.log
+comments.db
+zap_report.html
+zap_report_after.html
+audit-report.json

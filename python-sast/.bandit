@@ -1,0 +1,13 @@
+profiles:
+    test_suite:
+        include:
+            - B101
+            - B608
+            - B105
+
+sev_level: MEDIUM
+confidence_level: MEDIUM
+
+exclude_dirs:
+    - 'venv'
+    - '.git'
